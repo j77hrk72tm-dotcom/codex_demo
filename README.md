@@ -13,4 +13,3 @@ mvn -pl eureka-server spring-boot:run
 ```
 
 Open `http://localhost:8761` after the service starts.
-
